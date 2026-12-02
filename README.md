@@ -186,15 +186,8 @@ website-scam-investigation/
 ├── Report/
 │   └── Website-Scam-Investigation-Report.md
 │
-├── Evidence/
-│   ├── Newbalala/
-│   │   └── newbalala-findings.txt
-│   │
-│   └── Asiacdnstatic/
-│       └── asiacdnstatic-findings.txt
-│
-└── LinkedIn/
-    └── project-post.md
+└── Evidence/
+    └── technical-evidence-documentation.md
 ```
 
 The directory structure represents the intended organization of the repository. Add each file when it is ready.
