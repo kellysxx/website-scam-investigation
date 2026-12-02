@@ -190,7 +190,10 @@ website-scam-investigation/
     └── technical-evidence-documentation.md
 ```
 
-The directory structure represents the intended organization of the repository. Add each file when it is ready.
+## Project Documentation
+
+- [Website Scam Investigation Report](Report/Website-Scam-Investigation-Report.md)
+- [Technical Evidence Documentation](Evidence/technical-evidence-documentation.md)
 
 ## Key Findings
 
