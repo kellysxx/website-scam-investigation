@@ -7,7 +7,6 @@
 **Environment:** Kali Linux
 **Investigator:** Kelechi Happiness Uzoma
 
-Extended description:
 
 This document records the technical evidence collected during the investigation of three domains associated with a reported suspicious online platform.
 ---
