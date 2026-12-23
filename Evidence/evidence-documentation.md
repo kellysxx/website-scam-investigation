@@ -9,7 +9,7 @@
 
 Extended description:
 
-Document DNS, WHOIS, HTTP, VirusTotal and Certificate Transparency findings for the three investigated domains.
+This document records the technical evidence collected during the investigation of three domains associated with a reported suspicious online platform.
 ---
 
 ## 1. Evidence Collection Summary
