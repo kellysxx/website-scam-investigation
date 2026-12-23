@@ -271,6 +271,29 @@ This evidence document records practical cybersecurity investigation activities 
 The work demonstrates how an entry-level cybersecurity analyst can collect technical observations, interpret indicators cautiously and document findings in a structured format.
 
 The investigation identified areas requiring further review, but the available technical observations do not conclusively prove that all investigated domains were malicious.
+Evidence Integrity and Preservation
+
+Evidence integrity is important to ensure that collected information remains accurate and has not been unintentionally modified.
+
+During this investigation, technical findings were documented using command outputs and publicly available security intelligence sources.
+
+Evidence Preservation
+
+* Record the commands used during investigation.
+* Preserve original command outputs where available.
+* Record the date and time of evidence collection.
+* Avoid modifying original evidence files.
+* Use SHA-256 hashing to verify file integrity where applicable.
+
+Limitations
+
+Screenshots were not captured during this investigation. Findings are therefore documented through written technical observations and available command outputs.
+
+Integrity Verification
+
+Where original files are available, SHA-256 hashes can be generated to help verify that files have not changed.
+
+Note: A hash can verify file integrity, but it does not independently prove the authenticity or accuracy of the original information.
 
 ---
 
