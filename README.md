@@ -1,10 +1,10 @@
-# Website Scam Investigation & Threat Analysis
+### Website Scam Investigation & Threat Analysis
 
 ![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-blue)
 ![Focus](https://img.shields.io/badge/Focus-Cybersecurity%20%7C%20OSINT-red)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
-## Project Overview
+### Project Overview
 
 This project documents a cybersecurity investigation into three domains associated with a reported suspicious online earning platform:
 
@@ -22,7 +22,7 @@ The project demonstrates practical application of Open-Source Intelligence (OSIN
 
 ---
 
-## Investigation Background
+### Investigation Background
 
 The investigation followed a report of an online earning platform requesting an initial payment of ₦4,900 and subsequently requesting another ₦25,000 before supposed earnings could be withdrawn.
 
@@ -30,7 +30,7 @@ These payment details are user-reported context and have not been independently 
 
 The objective was to examine the associated domains and document observable technical indicators.
 
-## Objectives
+### Objectives
 
 - Investigate suspicious domains using publicly available information.
 - Examine domain registration details.
@@ -41,7 +41,7 @@ The objective was to examine the associated domains and document observable tech
 - Examine available Certificate Transparency information.
 - Document findings and investigation limitations.
 
-## Tools and Technologies
+### Tools and Technologies
 
 | Tool | Purpose |
 |---|---|
@@ -54,7 +54,7 @@ The objective was to examine the associated domains and document observable tech
 
 ---
 
-## Domains Investigated
+### Domains Investigated
 
 ### 1. eghduej.com
 
