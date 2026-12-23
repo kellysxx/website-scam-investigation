@@ -187,6 +187,7 @@ website-scam-investigation/
 │   └── Website-Scam-Investigation-Report.md
 │
 └── Evidence/
+    ├── evidence-documentation.md
     └── technical-evidence-documentation.md
 ```
 
@@ -225,6 +226,7 @@ website-scam-investigation/
 - DNS and HTTP responses may change.
 - A single security vendor detection does not prove malicious activity.
 - No unauthorized access, exploitation or penetration testing was performed.
+
 
 ## Conclusion
 
