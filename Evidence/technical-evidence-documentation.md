@@ -14,7 +14,7 @@ This document records the technical observations collected during an investigati
 
 - `eghduej.com`
 - `newbalala.com`
-- `asiacdnstatic.com`
+- `asiacdnstatic.com
 
 The purpose was to examine publicly available domain information, DNS records, subdomains, HTTP responses, domain reputation and Certificate Transparency information.
 
@@ -264,7 +264,7 @@ For further technical investigation:
 4. Review future VirusTotal results.
 5. Investigate newly discovered subdomains where relevant.
 
-## 9. Conclusion
+### 9. Conclusion
 
 This evidence document records practical cybersecurity investigation activities involving domain research, DNS analysis, subdomain identification, HTTP response inspection, VirusTotal and Certificate Transparency research.
 
@@ -272,7 +272,7 @@ The work demonstrates how an entry-level cybersecurity analyst can collect techn
 
 The investigation identified areas requiring further review, but the available technical observations do not conclusively prove that all investigated domains were malicious.
 
-## 10. Evidence Integrity and Preservation
+### 10. Evidence Integrity and Preservation
 
 Evidence integrity is important to ensure that collected information remains accurate and has not been unintentionally modified.
 
